@@ -44,7 +44,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/j13g/proprietary/etc/wifi/nvram_mfg.txt:system/vendor/etc/wifi/nvram_mfg.txt \
     vendor/samsung/j13g/proprietary/etc/wifi/nvram_net.txt:system/vendor/etc/wifi/nvram_net.txt \
     vendor/samsung/j13g/proprietary/vendor/firmware/BCM43430A1_001.002.009.0015.0000_01_Samsung_GrandNeo_VE_2-STOPBIT_TEST_ONLY.hcd:system/vendor/firmware/BCM43430A1_001.002.009.0015.0000_01_Samsung_GrandNeo_VE_2-STOPBIT_TEST_ONLY.hcd \
-    vendor/samsung/j13g/proprietary/etc/audio_hw.xml:system/vendor/etc/audio_hw.xml \
     vendor/samsung/j13g/proprietary/etc/audio_para:system/vendor/etc/audio_para \
     vendor/samsung/j13g/proprietary/etc/codec_pga.xml:system/vendor/etc/codec_pga.xml \
     vendor/samsung/j13g/proprietary/etc/tiny_hw.xml:system/vendor/etc/tiny_hw.xml
