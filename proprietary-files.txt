@@ -1,0 +1,5 @@
+# Files from the stock firmware: name here, SHA-1
+firmware/brcm/brcmfmac43430-sdio.bin|4422171e143fb45e3131d57d9ea6f5688d6fdfb4
+firmware/brcm/brcmfmac43430-sdio.txt|5ba46d6d5cbec4afb3b693975b2bbd3b81e246ec
+firmware/brcm/BCM43430A1.hcd|742f3a79a3adcbda3e8f3ea9cad4e0d89e66806c
+lib/libomx_avcdec_hw_sprd.so|b111be1cb906eadb6e6ff24af0ec1e5d6a348aed
