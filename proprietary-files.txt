@@ -1,10 +1,14 @@
 # Files from the stock firmware: name here, SHA-1
-firmware/brcm/brcmfmac43430-sdio.bin|4422171e143fb45e3131d57d9ea6f5688d6fdfb4
+firmware/brcm/stock/brcmfmac43430-sdio.bin|4422171e143fb45e3131d57d9ea6f5688d6fdfb4
 firmware/brcm/brcmfmac43430-sdio.txt|5ba46d6d5cbec4afb3b693975b2bbd3b81e246ec
 firmware/brcm/BCM43430A1.hcd|742f3a79a3adcbda3e8f3ea9cad4e0d89e66806c
 bin/gpsd|3aeb1c2519efbdbb6fa11e3b6684c52f4c163776
 
-# Made from the tables in the stock camera library (lib/hw/camera.sc8830.so),
-# in the format that drivers/media/platform/sprd/sr541.c describes
-firmware/sr541.fw|8407565bb0edd261cf1caa6a3e2d66f8eef2214b
-firmware/sr200pc20.fw|c268bbfe7303383b056682923e267844be260987
+# From linux-firmware: cypress/cyfmac43430-sdio.bin and .clm_blob, 7.45.98.118 of
+# 2021-03-30, and their licence
+firmware/brcm/brcmfmac43430-sdio.bin|623479074bf0ac270c8b8d989beee51ee051e09b
+firmware/brcm/brcmfmac43430-sdio.clm_blob|981dd3dfb09ffe8359270ad8f25a596949d79c6c
+firmware/brcm/LICENCE.cypress|667aeb0c38a7759c042fd316ea07b5d64ec91ed9
+
+# Made from the tables in the stock camera library (lib/hw/camera.sc8830.so)
+firmware/sr541.txt|40ac4662594d398f038fed23d6ca461d47243c8c

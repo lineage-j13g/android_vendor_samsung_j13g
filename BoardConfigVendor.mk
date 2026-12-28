@@ -4,4 +4,5 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-# Nothing here needs a board setting.
+# Settings for the back camera's sensor, see camera/sensors in the common tree
+TARGET_SR541_SETTINGS := vendor/samsung/j13g/proprietary/firmware/sr541.txt
