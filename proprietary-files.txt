@@ -12,3 +12,7 @@ firmware/brcm/LICENCE.cypress|667aeb0c38a7759c042fd316ea07b5d64ec91ed9
 
 # Made from the tables in the stock camera library (lib/hw/camera.sc8830.so)
 firmware/sr541.txt|40ac4662594d398f038fed23d6ca461d47243c8c
+
+# Taken out of the stock encoder (lib/libomx_avcenc_hw_sprd.so) with
+# tests/avc/encprogram.py of the common tree: 3248 bytes that the codec chip loads
+firmware/sc8830-avcenc.bin|f0b9601b3df4ddcefbb58791ec6d0f1f95f1f35d

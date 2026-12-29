@@ -25,6 +25,10 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     $(SC7727S_BRCM)/BCM43430A1.hcd:$(SC7727S_BRCM_OUT)/BCM43430A1.hcd
 
+# The tables and the small program that the codec chip loads to encode H.264
+PRODUCT_COPY_FILES += \
+    vendor/samsung/j13g/proprietary/firmware/sc8830-avcenc.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/sc8830-avcenc.bin
+
 # Broadcom's GPS daemon.  All that it talks to is open: sc7727s-common/gps.
 PRODUCT_COPY_FILES += \
     vendor/samsung/j13g/proprietary/bin/gpsd:$(TARGET_COPY_OUT_VENDOR)/bin/gpsd
